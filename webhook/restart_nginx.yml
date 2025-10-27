@@ -1,0 +1,6 @@
+- name: Restart NGINX container
+  hosts: localhost
+  connection: local
+  tasks:
+    - name: Restart NGINX using Docker
+      command: docker restart sample-nginx
